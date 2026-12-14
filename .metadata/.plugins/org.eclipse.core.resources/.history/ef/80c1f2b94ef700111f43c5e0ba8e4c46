@@ -1,0 +1,5 @@
+package com.uisrael.gestiondepermisos.demo.dominio.entidades;
+
+public class EmpleadoEntity {
+
+}

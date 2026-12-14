@@ -1,0 +1,30 @@
+package com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa;
+
+import java.io.Serializable;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import lombok.Data;
+
+@Entity
+@Data
+
+public class SMantemiento implements Serializable{
+
+	private static final long serialVersionUID = 1L;
+	@Id
+
+	private int idAsignacion;
+	private int ordenId;
+	private int empleadoId;
+	private int asignadoPorUsuarioId;
+	private String rolAsignacion;
+	private LocalDate fechaAsignacion;
+	private LocalDate fechaFin;
+	private String estado;
+	private LocalDateTime fechaRegistro;
+	private String observaciones;
+
+}

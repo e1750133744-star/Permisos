@@ -1,0 +1,31 @@
+package com.uisrael.gestiondepermisos.demo.dominio.entidades;
+
+import java.io.Serializable;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import lombok.Data;
+
+@Entity
+@Data
+
+public class OrdenTrabajoEntity implements Serializable{
+	
+	private static final long serialVersionUID = 1L;
+	@Id
+	private int idOt;
+	private String codigo;
+	private String descripcion;
+	private String area;
+	private String prioridad;
+	private LocalDate fechaProgramada;
+	private LocalDate fechaReal;
+	private String estado;
+	private Integer responsableId;
+	private Integer creadorId;
+	private LocalDateTime fechaCreacion;
+	private String observaciones;
+	
+}

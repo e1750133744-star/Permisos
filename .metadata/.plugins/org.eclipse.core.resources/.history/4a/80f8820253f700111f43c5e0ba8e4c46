@@ -1,0 +1,90 @@
+package com.uisrael.gestiondepermisos.demo;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.Empleado;
+import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.HSE;
+import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.OrdenTrabajo;
+import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.Permisos;
+import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.Rol;
+import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.SMantemiento;
+import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.TMantenimiento;
+import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.Usuario;
+
+@SpringBootTest
+class DemoApplicationTests {
+
+        Empleado empleado = new Empleado();
+        empleado.setIdEmpleado (1);
+        empleado.setNombre("Carlos");
+        empleado.setApellido("Mendoza");
+        empleado.setIdentificacion("1723456789");
+        empleado.setCargo("Tecnico de Mantenimiento");
+        empleado.setArea("Mantenimiento");
+        empleado.setTelefono("0991234567");
+        empleado.setCorreo("carlos@womm.com");
+        empleado.setEstado(true);
+
+        Rol rol = new Rol();
+        rol.setIdRol(1);
+        rol.setNombre("SUPERVISOR_MANTENIMIENTO");
+        rol.setDescripcion("Gestiona y supervisa las ordenes");
+        rol.setEstado(true);
+
+        Usuario usuario = new Usuario();
+        usuario.setIdUsuario(1);
+        usuario.setNombre("Andres");
+        usuario.setApellido("Lopez");
+        usuario.setCorreo("andres@womm.com");
+        usuario.setPassword("PasswordTemporal123");
+        usuario.setEstado(true);
+        usuario.setCambioPassword(true);
+
+        SMantemiento supervisor = new SMantemiento();
+        supervisor.setIdSupervisor(1);
+        supervisor.setNombre("Andres Lopez");
+        supervisor.setArea("Mantenimiento");
+        supervisor.setEstado(true);
+
+        TMantenimiento tecnico = new TMantenimiento();
+        tecnico.setIdTecnico(1);
+        tecnico.setNombre("Carlos Mendoza");
+        tecnico.setEspecialidad("Mantenimiento Industrial");
+        tecnico.setEstado(true);
+
+        OrdenTrabajo orden = new OrdenTrabajo();
+        orden.setIdOrden(1);
+        orden.setCodigo("OT-2026-001");
+        orden.setDescripcion("Mantenimiento preventivo de bomba");
+        orden.setArea("Produccion");
+        orden.setPrioridad("ALTA");
+        orden.setFechaProgramada(LocalDate.now());
+        orden.setEstado("PENDIENTE");
+        orden.setObservaciones("Trabajo programado");
+
+        Permisos permiso = new Permisos();
+        permiso.setIdPermiso(1);
+        permiso.setNombre("Permiso de Trabajo");
+        permiso.setTipo("PT");
+        permiso.setEstado("PENDIENTE");
+
+        HSE hse = new HSE();
+        hse.setIdHse(1);
+        hse.setDescripcion("Verificacion de seguridad del trabajo");
+        hse.setEstado("EN_REVISION");
+        hse.setFechaRegistro(LocalDate.now());
+
+
+        System.out.println("==================================");
+        System.out.println("PRUEBA WOMM EJECUTADA");
+        System.out.println("Empleado: " + empleado.getNombre());
+        System.out.println("Orden: " + orden.getCodigo());
+        System.out.println("Supervisor: " + supervisor.getNombre());
+        System.out.println("Tecnico: " + tecnico.getNombre());
+        System.out.println("Permiso: " + permiso.getNombre());
+        System.out.println("HSE: " + hse.getEstado());
+        System.out.println("==================================");
+    }
+}
+
