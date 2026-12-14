@@ -1,9 +1,7 @@
 package com.uisrael.gestiondepermisos.demo;
 
-
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
-
 import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.Empleado;
 
 @SpringBootTest
