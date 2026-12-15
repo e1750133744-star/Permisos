@@ -1,10 +1,18 @@
 package com.uisrael.gestiondepermisos.demo.dominio.entidades;
 
+import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import lombok.Data;
+
+
 public class OrdenTrabajoEntity {
-		public OrdenTrabajoEntity(int idOt, String codigo, String descripcion, String area, String prioridad,
+	
+	
+	public OrdenTrabajoEntity(int idOt, String codigo, String descripcion, String area, String prioridad,
 			LocalDate fechaProgramada, LocalDate fechaReal, String estado, Integer responsableId, Integer creadorId,
 			LocalDateTime fechaCreacion, String observaciones) {
 		super();

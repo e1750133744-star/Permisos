@@ -1,10 +1,11 @@
 package com.uisrael.gestiondepermisos.demo.dominio.entidades;
 
-import java.time.LocalDate;
-import java.time.LocalDateTime;
 
 
-public class HSEEntity{
+
+public class HSEEntity {
+	
+	
     public HSEEntity(int idDocumento, int ordenId, String tipo, String nombreArchivo, String rutaArchivo,
 			LocalDate fechaEmision, LocalDate fechaVencimiento, String estado, String observaciones,
 			int registradoPorUsuarioId, int revisadoPorUsuarioId, LocalDateTime fechaRegistro,
