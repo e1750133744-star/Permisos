@@ -3,13 +3,13 @@ package com.uisrael.gestiondepermisos.demo.dominio.repositorio;
 import java.util.List;
 import java.util.Optional;
 
-import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.EmpleadoEntity;
+import com.uisrael.gestiondepermisos.demo.dominio.entidades.Empleado;
 
 public interface IEmpleadoRepository {
 
-	EmpleadoEntity guardar (EmpleadoEntity empleado);
-	Optional<EmpleadoEntity> BuscarPorId(int idEmpleado);
-	List<EmpleadoEntity> listarTodos();
+	Empleado guardar (Empleado empleado);
+	Optional<Empleado> BuscarPorId(int idEmpleado);
+	List<Empleado> listarTodos();
 	void eliminar (int idEmpleado);
 	
 }
