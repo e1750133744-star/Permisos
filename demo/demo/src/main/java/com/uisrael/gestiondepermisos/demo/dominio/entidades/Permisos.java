@@ -7,11 +7,11 @@ public class Permisos  {
 	public Permisos() {
 		super();
 	}
-	private int idPermiso;
+	private Integer idPermiso;
     private String nombre;
     private String descripcion;
     private Boolean estado;
-	public int getIdPermiso() {
+	public Integer getIdPermiso() {
 		return idPermiso;
 	}
 	public void setIdPermiso(int idPermiso) {

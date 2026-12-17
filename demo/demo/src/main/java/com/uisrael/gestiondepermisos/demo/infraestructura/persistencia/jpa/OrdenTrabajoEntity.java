@@ -16,7 +16,7 @@ public class OrdenTrabajoEntity implements Serializable{
 
 	private static final long serialVersionUID = 1L;
 	@Id
-	private int idOt;
+	private Integer idOt;
 	private String codigo;
 	private String descripcion;
 	private String area;

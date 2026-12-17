@@ -10,8 +10,8 @@ public class HSE {
 	public HSE() {
 		super();
 	}
-	private int idDocumento;
-    private int ordenId;
+	private Integer idDocumento;
+    private Integer ordenId;
     private String tipo;
     private String nombreArchivo;
     private String rutaArchivo;
@@ -19,17 +19,17 @@ public class HSE {
     private LocalDate fechaVencimiento;
     private String estado;
     private String observaciones;
-    private int registradoPorUsuarioId;
-    private int revisadoPorUsuarioId;
+    private Integer registradoPorUsuarioId;
+    private Integer revisadoPorUsuarioId;
     private LocalDateTime fechaRegistro;
     private LocalDateTime fechaRevision;
-	public int getIdDocumento() {
+	public Integer getIdDocumento() {
 		return idDocumento;
 	}
 	public void setIdDocumento(int idDocumento) {
 		this.idDocumento = idDocumento;
 	}
-	public int getOrdenId() {
+	public Integer getOrdenId() {
 		return ordenId;
 	}
 	public void setOrdenId(int ordenId) {
@@ -77,13 +77,13 @@ public class HSE {
 	public void setObservaciones(String observaciones) {
 		this.observaciones = observaciones;
 	}
-	public int getRegistradoPorUsuarioId() {
+	public Integer getRegistradoPorUsuarioId() {
 		return registradoPorUsuarioId;
 	}
 	public void setRegistradoPorUsuarioId(int registradoPorUsuarioId) {
 		this.registradoPorUsuarioId = registradoPorUsuarioId;
 	}
-	public int getRevisadoPorUsuarioId() {
+	public Integer getRevisadoPorUsuarioId() {
 		return revisadoPorUsuarioId;
 	}
 	public void setRevisadoPorUsuarioId(int revisadoPorUsuarioId) {

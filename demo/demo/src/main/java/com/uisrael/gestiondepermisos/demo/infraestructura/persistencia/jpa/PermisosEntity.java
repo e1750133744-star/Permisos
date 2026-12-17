@@ -14,7 +14,7 @@ public class PermisosEntity implements Serializable{
 	
 	private static final long serialVersionUID = 1L;
 	@Id
-    private int idPermiso;
+    private Integer idPermiso;
     private String nombre;
     private String descripcion;
     private Boolean estado;

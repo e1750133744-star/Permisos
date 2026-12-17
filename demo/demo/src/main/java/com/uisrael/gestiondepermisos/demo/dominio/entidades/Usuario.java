@@ -8,7 +8,7 @@ public class Usuario {
 	public Usuario() {
 		super();
 	}
-	private int idCliente;
+	private Integer idCliente;
 	private String nombre;
     private String apellido;
     private String correo;
@@ -19,7 +19,7 @@ public class Usuario {
     private Boolean cambioPassword;
     private LocalDateTime ultimoAcceso;
     private LocalDateTime fechaCreacion;
-	public int getIdCliente() {
+	public Integer getIdCliente() {
 		return idCliente;
 	}
 	public void setIdCliente(int idCliente) {

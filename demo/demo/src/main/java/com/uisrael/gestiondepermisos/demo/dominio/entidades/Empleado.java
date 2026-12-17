@@ -8,7 +8,7 @@ public class Empleado {
 		super();
 	}
 
-	private int idEmpleado; 
+	private Integer idEmpleado; 
 	private String nombre;
     private String apellido;
     private String identificacion;
@@ -19,7 +19,7 @@ public class Empleado {
     private Boolean estado;
     
     
-	public int getIdEmpleado() {
+	public Integer getIdEmpleado() {
 		return idEmpleado;
 	}
 

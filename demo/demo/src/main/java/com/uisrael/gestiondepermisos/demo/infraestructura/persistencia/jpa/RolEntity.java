@@ -14,7 +14,7 @@ public class RolEntity implements Serializable{
 	
 	private static final long serialVersionUID = 1L;
 	@Id
-	private int idRol;
+	private Integer idRol;
 	private String nombre;
 	private String descripcion;
 	private boolean estado;

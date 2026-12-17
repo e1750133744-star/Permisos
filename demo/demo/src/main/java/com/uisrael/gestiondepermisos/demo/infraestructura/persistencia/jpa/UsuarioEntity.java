@@ -15,7 +15,7 @@ public class UsuarioEntity implements Serializable{
 	
 	private static final long serialVersionUID = 1L;
 	@Id
-	private int idCliente;
+	private Integer idCliente;
 	private String nombre;
     private String apellido;
     private String correo;

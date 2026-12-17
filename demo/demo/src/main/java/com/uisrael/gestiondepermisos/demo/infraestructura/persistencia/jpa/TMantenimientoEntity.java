@@ -17,9 +17,9 @@ public class TMantenimientoEntity implements Serializable{
 	private static final long serialVersionUID = 1L;
 	@Id
 	
-	private int idActividad;
-    private int ordenId;
-    private int empleadoResponsableId;
+	private Integer idActividad;
+    private Integer ordenId;
+    private Integer empleadoResponsableId;
     private String descripcion;
     private LocalDate fechaProgramada;
     private LocalDate fechaReal;

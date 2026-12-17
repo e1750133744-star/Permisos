@@ -7,11 +7,11 @@ public class Rol  {
 	public Rol() {
 		super();
 	}
-	private int idRol;
+	private Integer idRol;
 	private String nombre;
 	private String descripcion;
 	private boolean estado;
-	public int getIdRol() {
+	public Integer getIdRol() {
 		return idRol;
 	}
 	public void setIdRol(int idRol) {

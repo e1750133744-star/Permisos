@@ -10,9 +10,9 @@ public class TMantenimiento {
 	public TMantenimiento() {
 		super();
 	}
-	private int idActividad;
-    private int ordenId;
-    private int empleadoResponsableId;
+	private Integer idActividad;
+    private Integer ordenId;
+    private Integer empleadoResponsableId;
     private String descripcion;
     private LocalDate fechaProgramada;
     private LocalDate fechaReal;
@@ -22,19 +22,19 @@ public class TMantenimiento {
     private String actualizadoPorUsuarioId;
     private LocalDateTime fechaRegistro;
     private LocalDateTime fechaActualizacion;
-	public int getIdActividad() {
+	public Integer getIdActividad() {
 		return idActividad;
 	}
 	public void setIdActividad(int idActividad) {
 		this.idActividad = idActividad;
 	}
-	public int getOrdenId() {
+	public Integer getOrdenId() {
 		return ordenId;
 	}
 	public void setOrdenId(int ordenId) {
 		this.ordenId = ordenId;
 	}
-	public int getEmpleadoResponsableId() {
+	public Integer getEmpleadoResponsableId() {
 		return empleadoResponsableId;
 	}
 	public void setEmpleadoResponsableId(int empleadoResponsableId) {

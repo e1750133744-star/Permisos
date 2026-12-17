@@ -16,8 +16,8 @@ public class HSEEntity implements Serializable {
 	
 	private static final long serialVersionUID = 1L;
 	@Id
-    private int idDocumento;
-    private int ordenId;
+    private Integer idDocumento;
+    private Integer ordenId;
     private String tipo;
     private String nombreArchivo;
     private String rutaArchivo;
@@ -25,8 +25,8 @@ public class HSEEntity implements Serializable {
     private LocalDate fechaVencimiento;
     private String estado;
     private String observaciones;
-    private int registradoPorUsuarioId;
-    private int revisadoPorUsuarioId;
+    private Integer registradoPorUsuarioId;
+    private Integer revisadoPorUsuarioId;
     private LocalDateTime fechaRegistro;
     private LocalDateTime fechaRevision;
 

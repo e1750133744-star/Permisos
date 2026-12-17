@@ -11,7 +11,7 @@ public class OrdenTrabajo {
 	public OrdenTrabajo() {
 		super();
 	}
-	private int idOt;
+	private Integer idOt;
 	private String codigo;
 	private String descripcion;
 	private String area;
@@ -23,7 +23,7 @@ public class OrdenTrabajo {
 	private Integer creadorId;
 	private LocalDateTime fechaCreacion;
 	private String observaciones;
-	public int getIdOt() {
+	public Integer getIdOt() {
 		return idOt;
 	}
 	public void setIdOt(int idOt) {

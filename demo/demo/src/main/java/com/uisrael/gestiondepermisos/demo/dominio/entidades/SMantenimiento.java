@@ -11,35 +11,35 @@ public class SMantenimiento {
 	public SMantenimiento() {
 		super();
 	}
-	private int idAsignacion;
-	private int ordenId;
-	private int empleadoId;
-	private int asignadoPorUsuarioId;
+	private Integer idAsignacion;
+	private Integer ordenId;
+	private Integer empleadoId;
+	private Integer asignadoPorUsuarioId;
 	private String rolAsignacion;
 	private LocalDate fechaAsignacion;
 	private LocalDate fechaFin;
 	private String estado;
 	private LocalDateTime fechaRegistro;
 	private String observaciones;
-	public int getIdAsignacion() {
+	public Integer getIdAsignacion() {
 		return idAsignacion;
 	}
 	public void setIdAsignacion(int idAsignacion) {
 		this.idAsignacion = idAsignacion;
 	}
-	public int getOrdenId() {
+	public Integer getOrdenId() {
 		return ordenId;
 	}
 	public void setOrdenId(int ordenId) {
 		this.ordenId = ordenId;
 	}
-	public int getEmpleadoId() {
+	public Integer getEmpleadoId() {
 		return empleadoId;
 	}
 	public void setEmpleadoId(int empleadoId) {
 		this.empleadoId = empleadoId;
 	}
-	public int getAsignadoPorUsuarioId() {
+	public Integer getAsignadoPorUsuarioId() {
 		return asignadoPorUsuarioId;
 	}
 	public void setAsignadoPorUsuarioId(int asignadoPorUsuarioId) {

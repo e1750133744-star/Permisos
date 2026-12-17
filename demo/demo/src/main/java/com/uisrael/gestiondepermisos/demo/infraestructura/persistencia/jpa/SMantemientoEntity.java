@@ -17,10 +17,10 @@ public class SMantemientoEntity implements Serializable{
 	private static final long serialVersionUID = 1L;
 	@Id
 
-	private int idAsignacion;
-	private int ordenId;
-	private int empleadoId;
-	private int asignadoPorUsuarioId;
+	private Integer idAsignacion;
+	private Integer ordenId;
+	private Integer empleadoId;
+	private Integer asignadoPorUsuarioId;
 	private String rolAsignacion;
 	private LocalDate fechaAsignacion;
 	private LocalDate fechaFin;
