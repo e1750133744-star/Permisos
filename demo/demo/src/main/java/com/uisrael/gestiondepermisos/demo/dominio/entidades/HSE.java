@@ -3,11 +3,11 @@ package com.uisrael.gestiondepermisos.demo.dominio.entidades;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
-public class HSEEntity {
+public class HSE {
 	
 	
     
-	public HSEEntity() {
+	public HSE() {
 		super();
 	}
 	private int idDocumento;

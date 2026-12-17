@@ -2,7 +2,7 @@ package com.uisrael.gestiondepermisos.demo;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
-import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.Empleado;
+import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.EmpleadoEntity;
 
 @SpringBootTest
 class DemoApplicationTests {
@@ -10,21 +10,21 @@ class DemoApplicationTests {
 	@Test
 	void prueba() {
  
-        Empleado empleado = new Empleado();
-        empleado.setIdEmpleado(1);
-        empleado.setNombre("Carlos");
-        empleado.setApellido("Mendoza");
-        empleado.setIdentificacion("1723456789");
-        empleado.setCargo("Tecnico de Mantenimiento");
-        empleado.setArea("Mantenimiento");
-        empleado.setTelefono("0991234567");
-        empleado.setCorreo("carlos@womm.com");
-        empleado.setEstado(true);
+        EmpleadoEntity empleadoEntity = new EmpleadoEntity();
+        empleadoEntity.setIdEmpleado(1);
+        empleadoEntity.setNombre("Carlos");
+        empleadoEntity.setApellido("Mendoza");
+        empleadoEntity.setIdentificacion("1723456789");
+        empleadoEntity.setCargo("Tecnico de Mantenimiento");
+        empleadoEntity.setArea("Mantenimiento");
+        empleadoEntity.setTelefono("0991234567");
+        empleadoEntity.setCorreo("carlos@womm.com");
+        empleadoEntity.setEstado(true);
 
       
         System.out.println("==================================");
         System.out.println("PRUEBA WOMM EJECUTADA");
-        System.out.println("Empleado: " + empleado.getNombre());
+        System.out.println("Empleado: " + empleadoEntity.getNombre());
        }
 }
 

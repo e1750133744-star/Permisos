@@ -9,15 +9,14 @@ import lombok.Data;
 
 @Entity
 @Data
-@Table (name = "rol")
-public class Rol implements Serializable{
+@Table (name = "permisos")
+public class PermisosEntity implements Serializable{
 	
 	private static final long serialVersionUID = 1L;
 	@Id
-	private int idRol;
-	private String nombre;
-	private String descripcion;
-	private boolean estado;
-	
-	
+    private int idPermiso;
+    private String nombre;
+    private String descripcion;
+    private Boolean estado;
+
 }

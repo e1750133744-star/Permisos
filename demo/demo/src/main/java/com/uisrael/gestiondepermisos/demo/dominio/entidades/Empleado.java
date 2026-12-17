@@ -2,9 +2,9 @@ package com.uisrael.gestiondepermisos.demo.dominio.entidades;
 
 
 
-public class EmpleadoEntity {
+public class Empleado {
 
-	public EmpleadoEntity() {
+	public Empleado() {
 		super();
 	}
 

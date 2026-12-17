@@ -2,10 +2,10 @@ package com.uisrael.gestiondepermisos.demo.dominio.entidades;
 
 import java.time.LocalDateTime;
 
-public class UsuarioEntity {
+public class Usuario {
 
 	
-	public UsuarioEntity() {
+	public Usuario() {
 		super();
 	}
 	private int idCliente;

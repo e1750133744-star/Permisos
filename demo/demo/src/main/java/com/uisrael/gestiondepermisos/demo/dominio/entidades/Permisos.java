@@ -1,10 +1,10 @@
 package com.uisrael.gestiondepermisos.demo.dominio.entidades;
 
-public class PermisosEntity  {
+public class Permisos  {
 
 	
    
-	public PermisosEntity() {
+	public Permisos() {
 		super();
 	}
 	private int idPermiso;

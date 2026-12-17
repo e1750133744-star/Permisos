@@ -1,10 +1,10 @@
 package com.uisrael.gestiondepermisos.demo.dominio.entidades;
 
 
-public class RolEntity  {
+public class Rol  {
 
 	
-	public RolEntity() {
+	public Rol() {
 		super();
 	}
 	private int idRol;

@@ -11,7 +11,7 @@ import lombok.Data;
 @Entity
 @Data
 @Table (name = "usuario")
-public class Usuario implements Serializable{
+public class UsuarioEntity implements Serializable{
 	
 	private static final long serialVersionUID = 1L;
 	@Id

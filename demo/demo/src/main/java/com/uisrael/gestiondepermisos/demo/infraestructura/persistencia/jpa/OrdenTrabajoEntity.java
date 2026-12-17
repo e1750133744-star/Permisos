@@ -12,7 +12,7 @@ import lombok.Data;
 @Entity
 @Data
 @Table (name = "orden_trabajo")
-public class OrdenTrabajo implements Serializable{
+public class OrdenTrabajoEntity implements Serializable{
 
 	private static final long serialVersionUID = 1L;
 	@Id

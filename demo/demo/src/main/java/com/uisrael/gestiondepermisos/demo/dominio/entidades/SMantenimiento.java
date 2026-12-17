@@ -4,11 +4,11 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 
-public class SMantenimientoEntity {
+public class SMantenimiento {
 
 
 	
-	public SMantenimientoEntity() {
+	public SMantenimiento() {
 		super();
 	}
 	private int idAsignacion;

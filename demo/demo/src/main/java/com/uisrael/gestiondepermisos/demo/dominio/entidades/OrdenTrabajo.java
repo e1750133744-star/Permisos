@@ -4,11 +4,11 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 
-public class OrdenTrabajoEntity {
+public class OrdenTrabajo {
 	
 	
 	
-	public OrdenTrabajoEntity() {
+	public OrdenTrabajo() {
 		super();
 	}
 	private int idOt;
