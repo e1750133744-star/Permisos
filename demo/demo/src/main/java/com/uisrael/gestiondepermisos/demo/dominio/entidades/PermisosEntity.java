@@ -3,12 +3,9 @@ package com.uisrael.gestiondepermisos.demo.dominio.entidades;
 public class PermisosEntity  {
 
 	
-    public PermisosEntity(int idPermiso, String nombre, String descripcion, Boolean estado) {
+   
+	public PermisosEntity() {
 		super();
-		this.idPermiso = idPermiso;
-		this.nombre = nombre;
-		this.descripcion = descripcion;
-		this.estado = estado;
 	}
 	private int idPermiso;
     private String nombre;

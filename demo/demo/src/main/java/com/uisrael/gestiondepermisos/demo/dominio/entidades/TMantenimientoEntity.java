@@ -6,23 +6,9 @@ import java.time.LocalDateTime;
 public class TMantenimientoEntity {
 
 	
-	public TMantenimientoEntity(int idActividad, int ordenId, int empleadoResponsableId, String descripcion,
-			LocalDate fechaProgramada, LocalDate fechaReal, String estado, String observaciones,
-			String registradoPorUsuarioId, String actualizadoPorUsuarioId, LocalDateTime fechaRegistro,
-			LocalDateTime fechaActualizacion) {
+	
+	public TMantenimientoEntity() {
 		super();
-		this.idActividad = idActividad;
-		this.ordenId = ordenId;
-		this.empleadoResponsableId = empleadoResponsableId;
-		this.descripcion = descripcion;
-		this.fechaProgramada = fechaProgramada;
-		this.fechaReal = fechaReal;
-		this.estado = estado;
-		this.observaciones = observaciones;
-		this.registradoPorUsuarioId = registradoPorUsuarioId;
-		this.actualizadoPorUsuarioId = actualizadoPorUsuarioId;
-		this.fechaRegistro = fechaRegistro;
-		this.fechaActualizacion = fechaActualizacion;
 	}
 	private int idActividad;
     private int ordenId;

@@ -6,24 +6,9 @@ import java.time.LocalDateTime;
 public class HSEEntity {
 	
 	
-    public HSEEntity(int idDocumento, int ordenId, String tipo, String nombreArchivo, String rutaArchivo,
-			LocalDate fechaEmision, LocalDate fechaVencimiento, String estado, String observaciones,
-			int registradoPorUsuarioId, int revisadoPorUsuarioId, LocalDateTime fechaRegistro,
-			LocalDateTime fechaRevision) {
+    
+	public HSEEntity() {
 		super();
-		this.idDocumento = idDocumento;
-		this.ordenId = ordenId;
-		this.tipo = tipo;
-		this.nombreArchivo = nombreArchivo;
-		this.rutaArchivo = rutaArchivo;
-		this.fechaEmision = fechaEmision;
-		this.fechaVencimiento = fechaVencimiento;
-		this.estado = estado;
-		this.observaciones = observaciones;
-		this.registradoPorUsuarioId = registradoPorUsuarioId;
-		this.revisadoPorUsuarioId = revisadoPorUsuarioId;
-		this.fechaRegistro = fechaRegistro;
-		this.fechaRevision = fechaRevision;
 	}
 	private int idDocumento;
     private int ordenId;

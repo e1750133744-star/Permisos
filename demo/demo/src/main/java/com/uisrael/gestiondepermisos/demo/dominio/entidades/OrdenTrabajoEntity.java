@@ -1,33 +1,15 @@
 package com.uisrael.gestiondepermisos.demo.dominio.entidades;
 
-import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
-
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import lombok.Data;
 
 
 public class OrdenTrabajoEntity {
 	
 	
-	public OrdenTrabajoEntity(int idOt, String codigo, String descripcion, String area, String prioridad,
-			LocalDate fechaProgramada, LocalDate fechaReal, String estado, Integer responsableId, Integer creadorId,
-			LocalDateTime fechaCreacion, String observaciones) {
+	
+	public OrdenTrabajoEntity() {
 		super();
-		this.idOt = idOt;
-		this.codigo = codigo;
-		this.descripcion = descripcion;
-		this.area = area;
-		this.prioridad = prioridad;
-		this.fechaProgramada = fechaProgramada;
-		this.fechaReal = fechaReal;
-		this.estado = estado;
-		this.responsableId = responsableId;
-		this.creadorId = creadorId;
-		this.fechaCreacion = fechaCreacion;
-		this.observaciones = observaciones;
 	}
 	private int idOt;
 	private String codigo;

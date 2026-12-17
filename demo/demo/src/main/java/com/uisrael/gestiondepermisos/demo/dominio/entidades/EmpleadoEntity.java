@@ -4,21 +4,10 @@ package com.uisrael.gestiondepermisos.demo.dominio.entidades;
 
 public class EmpleadoEntity {
 
-	
-	public EmpleadoEntity(int idEmpleado, String nombre, String apellido, String identificacion, String cargo,
-			String area, String telefono, String correo, Boolean estado) {
+	public EmpleadoEntity() {
 		super();
-		
-		this.idEmpleado = idEmpleado;
-		this.nombre = nombre;
-		this.apellido = apellido;
-		this.identificacion = identificacion;
-		this.cargo = cargo;
-		this.area = area;
-		this.telefono = telefono;
-		this.correo = correo;
-		this.estado = estado;
 	}
+
 	private int idEmpleado; 
 	private String nombre;
     private String apellido;

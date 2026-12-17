@@ -4,21 +4,9 @@ import java.time.LocalDateTime;
 
 public class UsuarioEntity {
 
-		public UsuarioEntity(int idCliente, String nombre, String apellido, String correo, String password, Integer rolId,
-			Integer empleadoId, Boolean estado, Boolean cambioPassword, LocalDateTime ultimoAcceso,
-			LocalDateTime fechaCreacion) {
+	
+	public UsuarioEntity() {
 		super();
-		this.idCliente = idCliente;
-		this.nombre = nombre;
-		this.apellido = apellido;
-		this.correo = correo;
-		this.password = password;
-		this.rolId = rolId;
-		this.empleadoId = empleadoId;
-		this.estado = estado;
-		this.cambioPassword = cambioPassword;
-		this.ultimoAcceso = ultimoAcceso;
-		this.fechaCreacion = fechaCreacion;
 	}
 	private int idCliente;
 	private String nombre;

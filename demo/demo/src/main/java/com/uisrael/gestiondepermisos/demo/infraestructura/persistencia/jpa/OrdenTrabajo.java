@@ -6,11 +6,12 @@ import java.time.LocalDateTime;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 import lombok.Data;
 
 @Entity
 @Data
-
+@Table (name = "orden_trabajo")
 public class OrdenTrabajo implements Serializable{
 
 	private static final long serialVersionUID = 1L;

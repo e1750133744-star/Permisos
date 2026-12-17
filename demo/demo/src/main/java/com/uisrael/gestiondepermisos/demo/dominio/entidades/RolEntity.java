@@ -3,12 +3,9 @@ package com.uisrael.gestiondepermisos.demo.dominio.entidades;
 
 public class RolEntity  {
 
-	public RolEntity(int idRol, String nombre, String descripcion, boolean estado) {
+	
+	public RolEntity() {
 		super();
-		this.idRol = idRol;
-		this.nombre = nombre;
-		this.descripcion = descripcion;
-		this.estado = estado;
 	}
 	private int idRol;
 	private String nombre;

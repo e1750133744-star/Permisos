@@ -1,31 +1,15 @@
 package com.uisrael.gestiondepermisos.demo.dominio.entidades;
 
-import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
-
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import lombok.Data;
 
 
 public class SMantenimientoEntity {
 
 
-	public SMantenimientoEntity(int idAsignacion, int ordenId, int empleadoId, int asignadoPorUsuarioId,
-			String rolAsignacion, LocalDate fechaAsignacion, LocalDate fechaFin, String estado,
-			LocalDateTime fechaRegistro, String observaciones) {
+	
+	public SMantenimientoEntity() {
 		super();
-		this.idAsignacion = idAsignacion;
-		this.ordenId = ordenId;
-		this.empleadoId = empleadoId;
-		this.asignadoPorUsuarioId = asignadoPorUsuarioId;
-		this.rolAsignacion = rolAsignacion;
-		this.fechaAsignacion = fechaAsignacion;
-		this.fechaFin = fechaFin;
-		this.estado = estado;
-		this.fechaRegistro = fechaRegistro;
-		this.observaciones = observaciones;
 	}
 	private int idAsignacion;
 	private int ordenId;
