@@ -1,6 +1,7 @@
 package com.uisrael.gestiondepermisos.demo.dominio.entidades;
 
-
+import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 public class TMantenimientoEntity {
 
