@@ -5,14 +5,15 @@ import java.util.Optional;
 
 import com.uisrael.gestiondepermisos.demo.dominio.entidades.Empleado;
 import com.uisrael.gestiondepermisos.demo.dominio.repositorio.IEmpleadoRepository;
+import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.EmpleadoEntity;
 import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.mapeadores.IEmpleadoMapper;
 import com.uisrael.gestiondepermisos.demo.infraestructura.repositorio.IEmpleadoJpa;
 
-public class EmpleadoRepositoryImpl implements IEmpleadoRepository{
+public class EmpleadoRepositoryImpl implements IEmpleadoRepository {
 
 	private final IEmpleadoJpa jpaRepositorio;
 	private final IEmpleadoMapper entityMapper;
-	
+
 	public EmpleadoRepositoryImpl(IEmpleadoJpa jpaRepositorio, IEmpleadoMapper entityMapper) {
 		this.jpaRepositorio = jpaRepositorio;
 		this.entityMapper = entityMapper;
@@ -20,26 +21,28 @@ public class EmpleadoRepositoryImpl implements IEmpleadoRepository{
 
 	@Override
 	public Empleado guardar(Empleado empleado) {
-		// TODO Auto-generated method stub
-		return null;
+
+		EmpleadoEntity entity = entityMapper.toEntity(empleado);
+		EmpleadoEntity guardado = jpaRepositorio.save(entity);
+		return entityMapper.toDominio(guardado);
 	}
 
 	@Override
 	public Optional<Empleado> BuscarPorId(int idEmpleado) {
-		// TODO Auto-generated method stub
-		return Optional.empty();
+
+		return jpaRepositorio.findById(idEmpleado).map(entityMapper::toDominio);
+
 	}
 
 	@Override
 	public List<Empleado> listarTodos() {
-		// TODO Auto-generated method stub
-		return null;
+
+		return jpaRepositorio.findAll().stream().map(entityMapper::toDominio).toList();
 	}
 
 	@Override
 	public void eliminar(int idEmpleado) {
-		// TODO Auto-generated method stub
-		
+		jpaRepositorio.deleteById(idEmpleado);
 	}
 
 }

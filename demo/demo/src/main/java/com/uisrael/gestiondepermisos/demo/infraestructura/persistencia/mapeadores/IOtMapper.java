@@ -10,6 +10,6 @@ import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.Orden
 public interface IOtMapper {
 	
 	OrdenTrabajo toDominio (OrdenTrabajoEntity entity);
-	OrdenTrabajoEntity toENEntity (OrdenTrabajo ot);
+	OrdenTrabajoEntity toEntity (OrdenTrabajo ot);
 
 }
