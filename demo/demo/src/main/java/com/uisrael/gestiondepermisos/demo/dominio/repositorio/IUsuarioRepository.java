@@ -7,12 +7,12 @@ import com.uisrael.gestiondepermisos.demo.dominio.entidades.Usuario;
 
 public interface IUsuarioRepository {
 
-    Usuario guardar(Usuario usuario);
+	Usuario guardar(Usuario usuario);
 
-    Optional<Usuario> buscarPorId(int id);
+	Optional<Usuario> buscarPorId(int id);
 
-    List<Usuario> listar();
+	List<Usuario> listar();
 
-    void eliminar(int id);
+	void eliminar(int id);
 
 }

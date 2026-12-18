@@ -5,15 +5,14 @@ import java.util.Optional;
 
 import com.uisrael.gestiondepermisos.demo.dominio.entidades.HSE;
 
-
 public interface IHSERepository {
 
-	   HSE guardar(HSE hse);
+	HSE guardar(HSE hse);
 
-	    Optional<HSE> buscarPorId(int id);
+	Optional<HSE> buscarPorId(int id);
 
-	    List<HSE> listar();
+	List<HSE> listar();
 
-	    void eliminar(int id);
+	void eliminar(int id);
 
 }

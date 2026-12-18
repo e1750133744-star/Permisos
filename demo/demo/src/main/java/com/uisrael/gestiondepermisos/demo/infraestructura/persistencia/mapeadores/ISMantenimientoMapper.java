@@ -8,8 +8,8 @@ import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.SMant
 @Mapper(componentModel = "spring")
 public interface ISMantenimientoMapper {
 
-    SMantenimiento toDominio(SMantemientoEntity entity);
+	SMantenimiento toDominio(SMantemientoEntity entity);
 
-    SMantemientoEntity toEntity(SMantenimiento supervisor);
+	SMantemientoEntity toEntity(SMantenimiento supervisor);
 
 }

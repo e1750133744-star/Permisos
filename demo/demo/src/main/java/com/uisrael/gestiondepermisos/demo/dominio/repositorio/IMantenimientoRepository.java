@@ -7,12 +7,12 @@ import com.uisrael.gestiondepermisos.demo.dominio.entidades.TMantenimiento;
 
 public interface IMantenimientoRepository {
 
-    TMantenimiento guardar(TMantenimiento tecnico);
+	TMantenimiento guardar(TMantenimiento tecnico);
 
-    Optional<TMantenimiento> buscarPorId(int id);
+	Optional<TMantenimiento> buscarPorId(int id);
 
-    List<TMantenimiento> listar();
+	List<TMantenimiento> listar();
 
-    void eliminar(int id);
+	void eliminar(int id);
 
 }

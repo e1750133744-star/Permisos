@@ -9,7 +9,8 @@ import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.HSEEn
 
 public interface IHseMapper {
 
-	HSE toDominio (HSEEntity entity);
-	HSEEntity toEntity (HSE hse);
-	
+	HSE toDominio(HSEEntity entity);
+
+	HSEEntity toEntity(HSE hse);
+
 }

@@ -5,14 +5,13 @@ import java.util.Optional;
 
 import com.uisrael.gestiondepermisos.demo.dominio.entidades.Permisos;
 
-
 public interface IPermisosRepository {
 
-	  Permisos guardar(Permisos permisos);
+	Permisos guardar(Permisos permisos);
 
-	    Optional<Permisos> buscarPorId(int id);
+	Optional<Permisos> buscarPorId(int id);
 
-	    List<Permisos> listar();
+	List<Permisos> listar();
 
-	    void eliminar(int id);
+	void eliminar(int id);
 }

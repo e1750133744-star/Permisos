@@ -11,8 +11,8 @@ import lombok.Data;
 
 @Entity
 @Data
-@Table (name = "orden_trabajo")
-public class OrdenTrabajoEntity implements Serializable{
+@Table(name = "orden_trabajo")
+public class OrdenTrabajoEntity implements Serializable {
 
 	private static final long serialVersionUID = 1L;
 	@Id
@@ -28,5 +28,5 @@ public class OrdenTrabajoEntity implements Serializable{
 	private Integer creadorId;
 	private LocalDateTime fechaCreacion;
 	private String observaciones;
-	
+
 }

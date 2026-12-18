@@ -8,8 +8,8 @@ import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.RolEn
 @Mapper(componentModel = "spring")
 public interface IRolMapper {
 
-    Rol toDominio(RolEntity entity);
+	Rol toDominio(RolEntity entity);
 
-    RolEntity toEntity(Rol rol);
+	RolEntity toEntity(Rol rol);
 
 }

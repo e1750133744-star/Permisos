@@ -8,8 +8,8 @@ import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.Permi
 @Mapper(componentModel = "spring")
 public interface IPermisosMapper {
 
-    Permisos toDominio(PermisosEntity entity);
+	Permisos toDominio(PermisosEntity entity);
 
-    PermisosEntity toEntity(Permisos permisos);
+	PermisosEntity toEntity(Permisos permisos);
 
 }

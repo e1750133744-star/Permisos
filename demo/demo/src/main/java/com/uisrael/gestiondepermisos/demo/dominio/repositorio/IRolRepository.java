@@ -7,11 +7,11 @@ import com.uisrael.gestiondepermisos.demo.dominio.entidades.Rol;
 
 public interface IRolRepository {
 
-	 Rol guardar(Rol rol);
+	Rol guardar(Rol rol);
 
-	    Optional<Rol> buscarPorId(int id);
+	Optional<Rol> buscarPorId(int id);
 
-	    List<Rol> listar();
+	List<Rol> listar();
 
-	    void eliminar(int id);
+	void eliminar(int id);
 }

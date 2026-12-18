@@ -8,8 +8,9 @@ import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.Orden
 @Mapper(componentModel = "spring")
 
 public interface IOtMapper {
-	
-	OrdenTrabajo toDominio (OrdenTrabajoEntity entity);
-	OrdenTrabajoEntity toEntity (OrdenTrabajo ot);
+
+	OrdenTrabajo toDominio(OrdenTrabajoEntity entity);
+
+	OrdenTrabajoEntity toEntity(OrdenTrabajo ot);
 
 }

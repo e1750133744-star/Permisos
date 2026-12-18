@@ -11,7 +11,8 @@ import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.Emple
 @Mapper(componentModel = "spring")
 public interface IEmpleadoMapper {
 
-	Empleado toDominio (EmpleadoEntity entity);
-	EmpleadoEntity toEntity (Empleado empleado);
-	
+	Empleado toDominio(EmpleadoEntity entity);
+
+	EmpleadoEntity toEntity(Empleado empleado);
+
 }

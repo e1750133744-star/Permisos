@@ -8,8 +8,8 @@ import com.uisrael.gestiondepermisos.demo.infraestructura.persistencia.jpa.Usuar
 @Mapper(componentModel = "spring")
 public interface IUsuarioMapper {
 
-    Usuario toDominio(UsuarioEntity entity);
+	Usuario toDominio(UsuarioEntity entity);
 
-    UsuarioEntity toEntity(Usuario usuario);
+	UsuarioEntity toEntity(Usuario usuario);
 
 }

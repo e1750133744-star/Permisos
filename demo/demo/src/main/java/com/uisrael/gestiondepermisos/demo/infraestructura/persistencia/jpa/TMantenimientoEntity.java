@@ -11,23 +11,23 @@ import lombok.Data;
 
 @Entity
 @Data
-@Table (name = "t_mantenimiento")
-public class TMantenimientoEntity implements Serializable{
-	
+@Table(name = "t_mantenimiento")
+public class TMantenimientoEntity implements Serializable {
+
 	private static final long serialVersionUID = 1L;
 	@Id
-	
+
 	private Integer idActividad;
-    private Integer ordenId;
-    private Integer empleadoResponsableId;
-    private String descripcion;
-    private LocalDate fechaProgramada;
-    private LocalDate fechaReal;
-    private String estado;
-    private String observaciones;
-    private String registradoPorUsuarioId;
-    private String actualizadoPorUsuarioId;
-    private LocalDateTime fechaRegistro;
-    private LocalDateTime fechaActualizacion;
-	
+	private Integer ordenId;
+	private Integer empleadoResponsableId;
+	private String descripcion;
+	private LocalDate fechaProgramada;
+	private LocalDate fechaReal;
+	private String estado;
+	private String observaciones;
+	private String registradoPorUsuarioId;
+	private String actualizadoPorUsuarioId;
+	private LocalDateTime fechaRegistro;
+	private LocalDateTime fechaActualizacion;
+
 }

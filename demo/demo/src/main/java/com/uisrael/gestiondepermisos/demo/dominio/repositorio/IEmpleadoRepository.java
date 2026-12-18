@@ -7,9 +7,12 @@ import com.uisrael.gestiondepermisos.demo.dominio.entidades.Empleado;
 
 public interface IEmpleadoRepository {
 
-	Empleado guardar (Empleado empleado);
+	Empleado guardar(Empleado empleado);
+
 	Optional<Empleado> BuscarPorId(int idEmpleado);
+
 	List<Empleado> listarTodos();
-	void eliminar (int idEmpleado);
-	
+
+	void eliminar(int idEmpleado);
+
 }

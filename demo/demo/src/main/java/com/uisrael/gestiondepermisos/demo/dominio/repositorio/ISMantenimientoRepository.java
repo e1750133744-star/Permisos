@@ -5,15 +5,14 @@ import java.util.Optional;
 
 import com.uisrael.gestiondepermisos.demo.dominio.entidades.SMantenimiento;
 
-
 public interface ISMantenimientoRepository {
 
-    SMantenimiento guardar(SMantenimiento supervisor);
+	SMantenimiento guardar(SMantenimiento supervisor);
 
-    Optional<SMantenimiento> buscarPorId(int id);
+	Optional<SMantenimiento> buscarPorId(int id);
 
-    List<SMantenimiento> listar();
+	List<SMantenimiento> listar();
 
-    void eliminar(int id);
+	void eliminar(int id);
 
 }
